@@ -59,7 +59,7 @@
                                 <th class="py-2 px-4 text-center">Aksi</th>
                             </tr>
                         </thead>
-                        <tbody>
+                        <tbody id="tabelMahasiswa">
                             <tr class="even:bg-gray-100 odd:bg-white">
                                 <td class="py-2 px-4">20211002</td>
                                 <td class="py-2 px-4">Siti Aminah</td>
@@ -149,6 +149,106 @@
         </div>
     </div>
     <script>
+        const mataKuliahList = {
+            mataKuliah: [
+                { kode: "MK001", nama: "Pemrograman Web", sks: 3, tugasP: 30, utsP: 30, uasP: 40 },
+                { kode: "MK002", nama: "Basis Data", sks: 3, tugasP: 30, utsP: 30, uasP: 40 },
+                { kode: "MK003", nama: "Algoritma", sks: 2, tugasP: 30, utsP: 30, uasP: 40 },
+                { kode: "MK004", nama: "Sistem Operasi", sks: 3, tugasP: 25, utsP: 35, uasP: 40 },
+            ],
+        };
+
+        const mahasiswaList = {
+            mahasiswa: [
+                { nim: "20211002", nama: "Siti Aminah", status: true, matkul: [{ matkulId: "MK001", tugas: 85, uts: 88, uas: 90 }] },
+                { nim: "20211003", nama: "Ahmad Fauzi", status: true, matkul: [{ matkulId: "MK002", tugas: 90, uts: 85, uas: 80 }] },
+                { nim: "20211004", nama: "Dewi Lestari", status: true, matkul: [{ matkulId: "MK003", tugas: 88, uts: 85, uas: 90 }] },
+                { nim: "20211005", nama: "Rudi Hartono", status: true, matkul: [{ matkulId: "MK004", tugas: 70, uts: 75, uas: 80 }] },
+                { nim: "20211001", nama: "Budi Santoso", status: true, matkul: [{ matkulId: "MK001", tugas: 85, uts: 88, uas: 90 }] },
+            ],
+        };
+
+        const show = () => {
+            mahasiswaList.mahasiswa.forEach((mhs) => {
+                console.log(`NIM: ${mhs.nim}, Nama: ${mhs.nama}, Status: ${mhs.status ? "Aktif" : "Tidak Aktif"}`);
+                console.log("Mata Kuliah:");
+
+                mhs.matkul.forEach((mk) => {
+                    const matkulName = mataKuliahList.mataKuliah.find((m) => m.kode === mk.matkulId).nama;
+                    console.log(`- ${matkulName}: Tugas ${mk.tugas}, UTS ${mk.uts}, UAS ${mk.uas}`);
+                });
+            });
+        };
+
+        const add = (mahasiswa) => mahasiswaList.mahasiswa.push(mahasiswa);
+
+        const update = (nim, dataBaru) => {
+            mahasiswaList.mahasiswa = mahasiswaList.mahasiswa.map((m) =>
+                m.nim === nim ? { ...m, ...dataBaru } : m
+            );
+        };
+
+        const deleteById = (nim) => {
+            mahasiswaList.mahasiswa = mahasiswaList.mahasiswa.filter((m) => m.nim !== nim);
+        };
+
+        const totalNilai = (nim) => {
+            const mahasiswa = mahasiswaList.mahasiswa.find((m) => m.nim === nim);
+            if (!mahasiswa) return "Mahasiswa tidak ditemukan";
+
+            return mahasiswa.matkul.map((mk) => {
+                const total = mk.tugas + mk.uts + mk.uas;
+                return { matkulId: mk.matkulId, total };
+            });
+        };
+
+        const kategoriNilai = (nilai) => {
+            if (nilai >= 85) return "A";
+            if (nilai >= 75) return "B";
+            if (nilai >= 65) return "C";
+            if (nilai >= 50) return "D";
+            return "E";
+        };
+
+        const IPS = (nim) => {
+            const mahasiswa = mahasiswaList.mahasiswa.find((m) => m.nim === nim);
+            if (!mahasiswa) return "Mahasiswa tidak ditemukan";
+
+            const totalSks = mahasiswa.matkul.reduce((sum, mk) => {
+                const matkul = mataKuliahList.mataKuliah.find((m) => m.kode === mk.matkulId);
+                return sum + matkul.sks;
+            }, 0);
+
+            const totalNilaiBobot = mahasiswa.matkul.reduce((sum, mk) => {
+                const total = mk.tugas * 0.3 + mk.uts * 0.3 + mk.uas * 0.4;
+                const matkul = mataKuliahList.mataKuliah.find((m) => m.kode === mk.matkulId);
+                return sum + total * matkul.sks;
+            }, 0);
+
+            return (totalNilaiBobot / totalSks).toFixed(2);
+        };
+
+        const clear = () => {
+            mahasiswaList.mahasiswa = [];
+        };
+
+        const jumlahMahasiswa = () => mahasiswaList.mahasiswa.length;
+
+        const sortByNIM = () => mahasiswaList.mahasiswa.sort((a, b) => a.nim.localeCompare(b.nim));
+
+        const sortByStatus = () => mahasiswaList.mahasiswa.sort((a, b) => b.status - a.status);
+
+        const jumlahAktifTidak = () => {
+            return {
+                aktif: mahasiswaList.mahasiswa.filter((m) => m.status).length,
+                tidakAktif: mahasiswaList.mahasiswa.filter((m) => !m.status).length,
+            };
+        };
+
+        const clearArray = () => {
+            mahasiswaList.mahasiswa.length = 0;
+        };
+
         function toggleProfileMenu() {
             document.getElementById('profileMenu').classList.toggle('hidden');
         }
@@ -168,6 +268,7 @@
 
         function submitForm(event) {
             event.preventDefault();
+
             alert('Mahasiswa berhasil ditambah!');
             closeModal();
         }
