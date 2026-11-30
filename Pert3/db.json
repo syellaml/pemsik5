@@ -1,0 +1,279 @@
+{
+  "dosen": [
+    {
+      "id": 1,
+      "nidn": "0611018801",
+      "nama": "Slamet",
+      "email": "slamet@dosen.ac.id",
+      "max_sks": 12
+    },
+    {
+      "id": 2,
+      "nidn": "0622029002",
+      "nama": "Tini",
+      "email": "tini@dosen.ac.id",
+      "max_sks": 10
+    },
+    {
+      "id": 3,
+      "nidn": "0633039003",
+      "nama": "Udin",
+      "email": "udin@dosen.ac.id",
+      "max_sks": 14
+    },
+    {
+      "id": 4,
+      "nidn": "0644049004",
+      "nama": "Vina",
+      "email": "vina@dosen.ac.id",
+      "max_sks": 16
+    },
+    {
+      "id": 5,
+      "nidn": "0655059005",
+      "nama": "Wawan",
+      "email": "wawan@dosen.ac.id",
+      "max_sks": 8
+    }
+  ],
+  "kelas": [
+    {
+      "id": 1,
+      "kode": "A11.4301",
+      "nama": "Teknik Informatika 4301",
+      "kapasitas": 40
+    },
+    {
+      "id": 2,
+      "kode": "A11.4302",
+      "nama": "Teknik Informatika 4302",
+      "kapasitas": 35
+    }
+  ],
+  "mahasiswa": [
+    {
+      "id": 1,
+      "nama": "Andi",
+      "nim": "M0001",
+      "max_sks": 18,
+      "kelasId": 1
+    },
+    {
+      "id": 2,
+      "nama": "Budi",
+      "nim": "M0002",
+      "max_sks": 20,
+      "kelasId": 2
+    },
+    {
+      "id": 3,
+      "nama": "Citra",
+      "nim": "M0003",
+      "max_sks": 22,
+      "kelasId": 1
+    },
+    {
+      "id": 4,
+      "nama": "Dina",
+      "nim": "M0004",
+      "max_sks": 18,
+      "kelasId": 2
+    },
+    {
+      "id": 5,
+      "nama": "Eko",
+      "nim": "M0005",
+      "max_sks": 24,
+      "kelasId": 1
+    },
+    {
+      "id": 6,
+      "nama": "Fajar",
+      "nim": "M0006",
+      "max_sks": 21,
+      "kelasId": 2
+    },
+    {
+      "id": 7,
+      "nama": "Gita",
+      "nim": "M0007",
+      "max_sks": 20,
+      "kelasId": 1
+    },
+    {
+      "id": 8,
+      "nama": "Hani",
+      "nim": "M0008",
+      "max_sks": 18,
+      "kelasId": 2
+    },
+    {
+      "id": 9,
+      "nama": "Iwan",
+      "nim": "M0009",
+      "max_sks": 20,
+      "kelasId": 1
+    },
+    {
+      "id": 10,
+      "nama": "Joko",
+      "nim": "M0010",
+      "max_sks": 18,
+      "kelasId": 2
+    },
+    {
+      "id": 11,
+      "nama": "Kiki",
+      "nim": "M0011",
+      "max_sks": 24,
+      "kelasId": 1
+    },
+    {
+      "id": 12,
+      "nama": "Lia",
+      "nim": "M0012",
+      "max_sks": 20,
+      "kelasId": 2
+    },
+    {
+      "id": 13,
+      "nama": "Maya",
+      "nim": "M0013",
+      "max_sks": 18,
+      "kelasId": 1
+    },
+    {
+      "id": 14,
+      "nama": "Nina",
+      "nim": "M0014",
+      "max_sks": 22,
+      "kelasId": 2
+    },
+    {
+      "id": 15,
+      "nama": "Oki",
+      "nim": "M0015",
+      "max_sks": 20,
+      "kelasId": 1
+    },
+    {
+      "id": 16,
+      "nama": "Putri",
+      "nim": "M0016",
+      "max_sks": 18,
+      "kelasId": 2
+    },
+    {
+      "id": 17,
+      "nama": "Qila",
+      "nim": "M0017",
+      "max_sks": 18,
+      "kelasId": 1
+    },
+    {
+      "id": 18,
+      "nama": "Rudi",
+      "nim": "M0018",
+      "max_sks": 21,
+      "kelasId": 2
+    },
+    {
+      "id": 19,
+      "nama": "Salsa",
+      "nim": "M0019",
+      "max_sks": 18,
+      "kelasId": 1
+    },
+    {
+      "id": 20,
+      "nama": "Tino",
+      "nim": "M0020",
+      "max_sks": 18,
+      "kelasId": 2
+    }
+  ],
+  "matakuliah": [
+    {
+      "id": 1,
+      "kode": "TIF101",
+      "nama": "Algoritma dan Pemrograman",
+      "sks": 3
+    },
+    {
+      "id": 2,
+      "kode": "TIF102",
+      "nama": "Basis Data",
+      "sks": 3
+    },
+    {
+      "id": 3,
+      "kode": "TIF103",
+      "nama": "Jaringan Komputer",
+      "sks": 2
+    }
+  ],
+  "rencana-studi": [
+    {
+      "id": 1,
+      "mata_kuliah_id": 1,
+      "dosen_id": 1,
+      "mahasiswa_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "user": [
+    {
+      "id": 1,
+      "name": "Admin 1",
+      "email": "admin@mail.com",
+      "password": "123456",
+      "role": "admin",
+      "permission": [
+        "dashboard.page",
+        "mahasiswa.page",
+        "mahasiswa.read",
+        "mahasiswa.create",
+        "mahasiswa.update",
+        "mahasiswa.delete",
+        "dosen.page",
+        "dosen.read",
+        "dosen.create",
+        "dosen.update",
+        "dosen.delete",
+        "matakuliah.page",
+        "matakuliah.read",
+        "matakuliah.create",
+        "matakuliah.update",
+        "matakuliah.delete",
+        "kelas.page",
+        "kelas.read",
+        "kelas.create",
+        "kelas.update",
+        "kelas.delete",
+        "users.page",
+        "users.read",
+        "users.update",
+        "rencana-studi.page",
+        "rencana-studi.read",
+        "rencana-studi.create",
+        "rencana-studi.update",
+        "rencana-studi.delete"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Mahasiswa 1",
+      "email": "mahasiswa@mail.com",
+      "password": "mahasiswa123",
+      "role": "mahasiswa",
+      "permission": [
+        "dashboard.page"
+      ]
+    }
+  ]
+}

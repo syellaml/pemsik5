@@ -1,0 +1,7 @@
+[
+  { "id": 1, "nidn": "0611018801", "nama": "Slamet", "email": "slamet@dosen.ac.id", "max_sks": 12 },
+  { "id": 2, "nidn": "0622029002", "nama": "Tini", "email": "tini@dosen.ac.id", "max_sks": 10 },
+  { "id": 3, "nidn": "0633039003", "nama": "Udin", "email": "udin@dosen.ac.id", "max_sks": 14 },
+  { "id": 4, "nidn": "0644049004", "nama": "Vina", "email": "vina@dosen.ac.id", "max_sks": 16 },
+  { "id": 5, "nidn": "0655059005", "nama": "Wawan", "email": "wawan@dosen.ac.id", "max_sks": 8 }
+]

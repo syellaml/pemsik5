@@ -1,0 +1,5 @@
+[
+  { "id": 1, "kode": "TIF101", "nama": "Algoritma dan Pemrograman", "sks": 3 },
+  { "id": 2, "kode": "TIF102", "nama": "Basis Data", "sks": 3 },
+  { "id": 3, "kode": "TIF103", "nama": "Jaringan Komputer", "sks": 2 }
+]
