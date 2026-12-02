@@ -1,61 +1,69 @@
-
 import { Link } from "react-router-dom";
 
-const MahasiswaTable = ({ mahasiswa, onEdit, onDelete }) => {
+import Button from "@/Pages/Admin/Components/Button";
+
+const MahasiswaTable = ({ mahasiswa = [], openEditModal, onDelete }) => {
   return (
-    <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white">
-      <table className="w-full text-left text-sm">
-        <thead className="bg-gray-100 text-gray-700">
+    <div className="overflow-x-auto">
+      <table className="w-full text-sm text-gray-700">
+        <thead className="bg-blue-600 text-white">
           <tr>
-            <th className="px-4 py-3">No.</th>
-            <th className="px-4 py-3">NIM</th>
-            <th className="px-4 py-3">Nama</th>
-            <th className="px-4 py-3">Status</th>
-            <th className="px-4 py-3">Aksi</th>
+            <th className="py-3 px-4 text-left">No.</th>
+            <th className="py-3 px-4 text-left">NIM</th>
+            <th className="py-3 px-4 text-left">Nama</th>
+            <th className="py-3 px-4 text-center">Status</th>
+            <th className="py-3 px-4 text-center">Aksi</th>
           </tr>
         </thead>
 
         <tbody>
           {mahasiswa.length > 0 ? (
             mahasiswa.map((mhs, index) => (
-              <tr key={mhs.nim} className="border-t border-gray-200">
-                <td className="px-4 py-3">{index + 1}</td>
-                <td className="px-4 py-3">{mhs.nim}</td>
-                <td className="px-4 py-3">{mhs.nama}</td>
-                <td className="px-4 py-3">
-                  {mhs.status ? "Aktif" : "Tidak Aktif"}
+              <tr
+                key={mhs.nim}
+                className={index % 2 === 0 ? "bg-white" : "bg-gray-50"}
+              >
+                <td className="py-3 px-4">{index + 1}</td>
+                <td className="py-3 px-4">{mhs.nim}</td>
+                <td className="py-3 px-4">{mhs.nama}</td>
+                <td className="py-3 px-4 text-center">
+                  <span
+                    className={`inline-block rounded-full px-3 py-1 text-xs font-semibold ${
+                      mhs.status
+                        ? "bg-green-100 text-green-700"
+                        : "bg-gray-200 text-gray-600"
+                    }`}
+                  >
+                    {mhs.status ? "Aktif" : "Tidak Aktif"}
+                  </span>
                 </td>
-                <td className="px-4 py-3">
-                  <div className="flex flex-wrap gap-2">
-                    <Link
-                      to={`/admin/mahasiswa/${mhs.nim}`}
-                      className="rounded bg-blue-600 px-3 py-1 text-white"
-                    >
-                      Detail
-                    </Link>
-
-                    <button
-                      type="button"
-                      onClick={() => onEdit(mhs)}
-                      className="rounded bg-yellow-500 px-3 py-1 text-white"
-                    >
-                      Edit
-                    </button>
-
-                    <button
-                      type="button"
-                      onClick={() => onDelete(mhs.nim)}
-                      className="rounded bg-red-600 px-3 py-1 text-white"
-                    >
-                      Hapus
-                    </button>
-                  </div>
+                <td className="py-3 px-4 text-center whitespace-nowrap space-x-1">
+                  <Link
+                    to={`/admin/mahasiswa/${mhs.nim}`}
+                    className="inline-block bg-blue-600 hover:bg-blue-700 text-white text-sm px-3 py-1 rounded-lg"
+                  >
+                    Detail
+                  </Link>
+                  <Button
+                    size="sm"
+                    variant="warning"
+                    onClick={() => openEditModal(mhs)}
+                  >
+                    Edit
+                  </Button>
+                  <Button
+                    size="sm"
+                    variant="danger"
+                    onClick={() => onDelete(mhs)}
+                  >
+                    Hapus
+                  </Button>
                 </td>
               </tr>
             ))
           ) : (
             <tr>
-              <td colSpan="5" className="px-4 py-6 text-center text-gray-500">
+              <td colSpan="5" className="py-8 text-center text-gray-500">
                 Belum ada data mahasiswa.
               </td>
             </tr>

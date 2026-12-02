@@ -1,6 +1,7 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { Navigate, createBrowserRouter, RouterProvider } from "react-router-dom";
+import { Toaster } from "react-hot-toast";
 
 import './App.css';
 
@@ -52,10 +53,6 @@ const router = createBrowserRouter([
             path: ":nim",
             element: <MahasiswaDetail />,
           },
-          {
-            path: "mahasiswa/:nim",
-            element: <MahasiswaDetail />,
-        },
         ],
       },
     ],
@@ -68,6 +65,7 @@ const router = createBrowserRouter([
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
+    <Toaster position="top-right" />
     <RouterProvider router={router} />
   </React.StrictMode>
 );
