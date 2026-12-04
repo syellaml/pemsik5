@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "nidn": "0615127404",
+    "nama": "Ajib Susanto, M.Kom",
+    "email": "ajib.susanto@dsn.dinus.ac.id",
+    "prodi": "Teknik Informatika - S1",
+    "status": true
+  },
+  {
+    "id": 2,
+    "nidn": "0629049401",
+    "nama": "Muhammad Syaifur Rohman, M.CS",
+    "email": "syaifur@dsn.dinus.ac.id",
+    "prodi": "Teknik Informatika - S1",
+    "status": true
+  }
+]

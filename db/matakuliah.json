@@ -1,0 +1,5 @@
+[
+  { "id": 1, "kode": "TI101", "nama": "Pemrograman Web Lanjut", "sks": 3, "semester": 5, "dosenId": 1 },
+  { "id": 2, "kode": "TI102", "nama": "Basis Data", "sks": 3, "semester": 3, "dosenId": 2 },
+  { "id": 3, "kode": "TI103", "nama": "Algoritma dan Struktur Data", "sks": 4, "semester": 2, "dosenId": 1 }
+]
