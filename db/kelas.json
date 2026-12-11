@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "kode": "A11.4617",
+    "mataKuliahId": 1,
+    "dosenId": 2,
+    "hari": "Kamis",
+    "jam": "15.30-18.00",
+    "ruang": "D.2.A"
+  },
+  {
+    "id": 2,
+    "kode": "A11.46RPL",
+    "mataKuliahId": 1,
+    "dosenId": 2,
+    "hari": "Jumat",
+    "jam": "18.30-21.00",
+    "ruang": "Kulino"
+  },
+  {
+    "id": 3,
+    "kode": "A11.4701",
+    "mataKuliahId": 2,
+    "dosenId": 1,
+    "hari": "Rabu",
+    "jam": "12.30-15.00",
+    "ruang": "D.2.A"
+  },
+  {
+    "id": 4,
+    "kode": "A11.4702",
+    "mataKuliahId": 2,
+    "dosenId": 1,
+    "hari": "Selasa",
+    "jam": "15.30-18.00",
+    "ruang": "D.2.A"
+  },
+  {
+    "id": 5,
+    "kode": "A11.4701",
+    "mataKuliahId": 3,
+    "dosenId": 1,
+    "hari": "Senin",
+    "jam": "12.30-15.00",
+    "ruang": "D.2.A"
+  },
+  {
+    "id": 6,
+    "kode": "A11.4504",
+    "mataKuliahId": 4,
+    "dosenId": 3,
+    "hari": "Rabu",
+    "jam": "09.30-12.00",
+    "ruang": "Kulino"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nim": "A11.2020.00001",
+    "nama": "Andi",
+    "kelompok": "A11.4701",
+    "status": true
+  },
+  {
+    "id": 2,
+    "nim": "A11.2020.00002",
+    "nama": "Budi",
+    "kelompok": "A11.4702",
+    "status": true
+  }
+]
