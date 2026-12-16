@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nim": "A11.2020.00001",
+    "nama": "Andi",
+    "kelompok": "A11.4701",
+    "status": true
+  },
+  {
+    "id": 2,
+    "nim": "A11.2020.00002",
+    "nama": "Budi",
+    "kelompok": "A11.4702",
+    "status": true
+  },
+  {
+    "id": 3,
+    "nim": "A11.2020.00003",
+    "nama": "Citra",
+    "kelompok": "A11.4504",
+    "status": true
+  },
+  {
+    "id": 4,
+    "nim": "A11.2020.00004",
+    "nama": "Dedi",
+    "kelompok": "A11.4617",
+    "status": true
+  },
+  {
+    "id": 5,
+    "nim": "A11.2020.00005",
+    "nama": "Eka",
+    "kelompok": "A11.46RPL",
+    "status": true
+  },
+  {
+    "id": 6,
+    "nim": "A11.2020.00006",
+    "nama": "Fajar",
+    "kelompok": "A11.4701",
+    "status": true
+  }
+]
