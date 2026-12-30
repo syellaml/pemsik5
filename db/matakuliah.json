@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "kode": "A11.64706",
+    "nama": "Pemrograman Sisi Klien",
+    "sks": 3,
+    "semester": 7
+  },
+  {
+    "id": 2,
+    "kode": "A11.64707",
+    "nama": "Pemrograman Sisi Server",
+    "sks": 3,
+    "semester": 7
+  },
+  {
+    "id": 3,
+    "kode": "A11.64605",
+    "nama": "Pemrograman Perangkat Bergerak",
+    "sks": 3,
+    "semester": 6
+  },
+  {
+    "id": 4,
+    "kode": "A11.64505",
+    "nama": "Kecerdasan Buatan",
+    "sks": 3,
+    "semester": 5
+  },
+  {
+    "id": 5,
+    "kode": "A11.64404",
+    "nama": "Pemrograman Web Lanjut",
+    "sks": 2,
+    "semester": 4
+  },
+  {
+    "id": 6,
+    "kode": "A11.64305",
+    "nama": "Pemrograman Berbasis Web",
+    "sks": 2,
+    "semester": 3
+  }
+]
